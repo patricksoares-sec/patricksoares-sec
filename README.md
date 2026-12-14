@@ -55,7 +55,7 @@ clearance: "Sigilo total · Disponível noites e fins de semana"
 
 > **Em preparação:** Blue Team Level 1 (BTL1) — Security Blue Team  
 > **Concluídos:** Digital Forensics Fundamentals · NIST CSF · LGPD · Microsoft Azure Administration  
-> **Labs ativos:** TryHackMe · Hack The Box (perfil privado por enquanto)
+> **Labs ativos:** TryHackMe · Hack The Box (perfil privado)
 
 ---
 
@@ -86,29 +86,16 @@ clearance: "Sigilo total · Disponível noites e fins de semana"
 
 ---
 
-### `> activity --recent`
-
-<!--START_SECTION:activity-->
-<!--END_SECTION:activity-->
-
-> Atualizado automaticamente via [github-readme-activity](https://github.com/JamesIves/github-readme-activity) (configure workflow `.github/workflows/activity.yml`)
-
----
-
 ### `> services --consulting`
 
-```text
-┌─────────────────────────────────────────────────────────────────┐
-│  CONSULTORIA EM SEGURANÇA DA INFORMAÇÃO                         │
-├─────────────────────────────────────────────────────────────────┤
-│  🔍 Diagnósticos & Pentest (OWASP, API, Cloud, Rede)            │
-│  🛡️  GRC: Políticas, PCI-DSS 4.0.1, LGPD, NIST CSF, Auditoria   │
-│  ⚙️  Hardening CIS, PAM, IAM/AD, Segregação de Segredos          │
-│  📊 SIEM: Elastic Stack, Otimização de Custos, Detecção/Alertas   │
-│  🔬 DFIR: Investigação, Forense, Parecer Técnico Crítico          │
-│  📦 Pacotes: Start Seguro · Pronto p/ Auditoria · Teste e Correção│
-└─────────────────────────────────────────────────────────────────┘
-```
+| Serviço | Descrição |
+|---------|-----------|
+| 🔍 **Diagnósticos & Pentest** | OWASP, API, Cloud, Rede |
+| 🛡️ **GRC & Compliance** | Políticas, PCI-DSS 4.0.1, LGPD, NIST CSF, Auditoria |
+| ⚙️ **Hardening & Identity** | CIS Benchmarks, PAM, IAM/AD, Segregação de Segredos |
+| 📊 **SIEM & Detection** | Elastic Stack, Otimização de Custos, Alertas, Regras Sigma |
+| 🔬 **DFIR & Forense** | Investigação, Análise Forense, Parecer Técnico Crítico |
+| 📦 **Pacotes** | Start Seguro · Pronto p/ Auditoria · Teste e Correção |
 
 > **Catálogo completo:** [catalogo-servicos-patrick-soares.html](https://github.com/patricksoares-sec/patricksoares-sec/blob/main/catalogo-servicos-patrick-soares.html)  
 > **Modelos:** Hora técnica (R$ 100/h) · Emergencial (R$ 150/h) · Banco de horas (20/40/80h)
@@ -156,6 +143,7 @@ clearance: "Sigilo total · Disponível noites e fins de semana"
   <sub><strong>"Prova digital que resiste ao contraditório."</strong></sub>
 </p>
 
+---
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,1,1&height=60&section=footer&animation=twinkling&fontAlignY=35&desc=Patrick%20Soares%20%7C%20Security%20Consulting&descAlignY=55&descAlign=50&descSize=14&fontColor=00D4FF&fontAlign=50" alt="Footer Wave" />
