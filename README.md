@@ -156,29 +156,6 @@ clearance: "Sigilo total · Disponível noites e fins de semana"
   <sub><strong>"Prova digital que resiste ao contraditório."</strong></sub>
 </p>
 
----
-
-### `> git --push-to-repo`
-
-```bash
-# Primeira vez (inicializar e subir)
-git init
-git add .
-git commit -m "feat: initial commit - README + projeto base"
-git branch -M main
-git remote add origin https://github.com/patricksoares-sec/patricksoares-sec.git
-git push -u origin main
-
-# Atualizações posteriores
-git add .
-git commit -m "chore: update README"
-git push
-
-# Ou tudo em uma linha (após primeiro push)
-git add . && git commit -m "chore: update README" && git push
-```
-
----
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,1,1&height=60&section=footer&animation=twinkling&fontAlignY=35&desc=Patrick%20Soares%20%7C%20Security%20Consulting&descAlignY=55&descAlign=50&descSize=14&fontColor=00D4FF&fontAlign=50" alt="Footer Wave" />
