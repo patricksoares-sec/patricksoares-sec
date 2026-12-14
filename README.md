@@ -67,7 +67,7 @@ clearance: "Sigilo total · Disponível noites e fins de semana"
 | [`cis-hardening-audit`](https://github.com/patricksoares-sec/cis-hardening-audit) | Playbook Ansible + validador CIS-CAT com relatório antes/depois (HTML) | `Ansible` `Python` `CIS-CAT` | 🚧 WIP |
 | [`dfir-triage-collector`](https://github.com/patricksoares-sec/dfir-triage-collector) | Coleta forense live-response (KAPE-style): MFT, Registry, EVTX, RAM, hash SHA256 | `Go` `Rust` `WinAPI` | 🚧 WIP |
 | [`compliance-as-code`](https://github.com/patricksoares-sec/compliance-as-code) | Policies Rego/OPA para PCI-DSS 4.0.1 (Azure/AWS/K8s) + GitHub Actions CI | `Rego` `OPA` `Terraform` | 🚧 WIP |
-| [`threat-hunt-queries`](https://github.com/patricksoares-sec/threat-hunt-queries) | Queries KQL/ES|QL/SPL mapeadas ao MITRE ATT&CK por tática (TA0001–TA0010) | `KQL` `ES|QL` `SPL` `YAML` | 🚧 WIP |
+| [`threat-hunt-queries`](https://github.com/patricksoares-sec/threat-hunt-queries) | Queries KQL/ES\|QL/SPL mapeadas ao MITRE ATT&CK por tática (TA0001–TA0010) | `KQL` `ES\|QL` `SPL` `YAML` | 🚧 WIP |
 
 > Todos os repos seguem padrão: **README completo → CI/CD → Testes → Docs → Licença MIT/Apache-2.0 → SECURITY.md**
 
@@ -124,7 +124,7 @@ clearance: "Sigilo total · Disponível noites e fins de semana"
   <a href="mailto:patricksoares901@proton.me">
     <img src="https://img.shields.io/badge/Email-Enviar_mensagem-FFD100?style=for-the-badge&logo=protonmail&logoColor=070B12&labelColor=070B12" alt="Email" />
   </a>
-<a href="https://dfir.patricksoares901.workers.dev/#contato" target="_blank">
+  <a href="https://dfir.patricksoares901.workers.dev/#contato" target="_blank">
     <img src="https://img.shields.io/badge/Site-Formul%C3%A1rio_de_contato-00D4FF?style=for-the-badge&logo=cloudflare&logoColor=070B12&labelColor=070B12" alt="Site" />
   </a>
   <a href="https://www.linkedin.com/in/patricksoares-sec" target="_blank">
@@ -147,7 +147,7 @@ clearance: "Sigilo total · Disponível noites e fins de semana"
 </p>
 
 <p align="center">
-  <sub>Patrick Soares de Moraes • DFIR | Blue Team | GRC | Security Consulting</sub><br>
+  <sub>Patrick Soares de Moraes • DFIR \| Blue Team \| GRC \| Security Consulting</sub><br>
   <sub>Campinas/SP • +55 (19) 99554-8205 • patricksoares901@proton.me</sub><br>
   <sub>dfir.patricksoares901.workers.dev • github.com/patricksoares-sec</sub>
 </p>
@@ -155,6 +155,28 @@ clearance: "Sigilo total · Disponível noites e fins de semana"
 <p align="center">
   <sub><strong>"Prova digital que resiste ao contraditório."</strong></sub>
 </p>
+
+---
+
+### `> git --push-to-repo`
+
+```bash
+# Primeira vez (inicializar e subir)
+git init
+git add .
+git commit -m "feat: initial commit - README + projeto base"
+git branch -M main
+git remote add origin https://github.com/patricksoares-sec/patricksoares-sec.git
+git push -u origin main
+
+# Atualizações posteriores
+git add .
+git commit -m "chore: update README"
+git push
+
+# Ou tudo em uma linha (após primeiro push)
+git add . && git commit -m "chore: update README" && git push
+```
 
 ---
 
