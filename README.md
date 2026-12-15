@@ -1,19 +1,19 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Space+Grotesk&weight=600&size=28&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Patrick+Soares+de+Moraes;DFIR+%7C+Blue+Team+%7C+GRC;Security+Consulting" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Space+Grotesk&weight=600&size=28&duration=3000&pause=1000&color=4183C4&center=true&vCenter=true&width=600&lines=Patrick+Soares+de+Moraes;DFIR+%7C+Blue+Team+%7C+GRC;Security+Consulting" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <a href="https://dfir.patricksoares901.workers.dev"><img src="https://img.shields.io/badge/Site-dfir.patricksoares901.workers.dev-00D4FF?style=for-the-badge&logo=cloudflare&logoColor=070B12&labelColor=070B12" alt="Site" /></a>
-  <a href="mailto:patricksoares901@proton.me"><img src="https://img.shields.io/badge/Email-patricksoares901@proton.me-00D4FF?style=for-the-badge&logo=protonmail&logoColor=070B12&labelColor=070B12" alt="Email" /></a>
-  <a href="https://wa.me/5519995548205"><img src="https://img.shields.io/badge/WhatsApp-+55_19_99554_8205-00FF88?style=for-the-badge&logo=whatsapp&logoColor=070B12&labelColor=070B12" alt="WhatsApp" /></a>
+  <a href="https://dfir.patricksoares901.workers.dev"><img src="https://img.shields.io/badge/Site-dfir.patricksoares901.workers.dev-4183C4?style=for-the-badge&logo=cloudflare&logoColor=F6F8FA&labelColor=24292E" alt="Site" /></a>
+  <a href="mailto:patricksoares901@proton.me"><img src="https://img.shields.io/badge/Email-patricksoares901@proton.me-4183C4?style=for-the-badge&logo=protonmail&logoColor=F6F8FA&labelColor=24292E" alt="Email" /></a>
+  <a href="https://wa.me/5519995548205"><img src="https://img.shields.io/badge/WhatsApp-+55_19_99554_8205-2DBA4E?style=for-the-badge&logo=whatsapp&logoColor=F6F8FA&labelColor=24292E" alt="WhatsApp" /></a>
   <a href="https://www.linkedin.com/in/patricksoares-sec"><img src="https://img.shields.io/badge/LinkedIn-patricksoares--sec-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Location-Campinas%2FSP-00D4FF?style=flat-square&logoColor=070B12&labelColor=070B12" alt="Location" />
-  <img src="https://img.shields.io/badge/Open_to-Consulting-00D4FF?style=flat-square&logoColor=070B12&labelColor=070B12" alt="Open to Consulting" />
-  <img src="https://img.shields.io/badge/PCI--DSS-4.0.1-00D4FF?style=flat-square&logoColor=070B12&labelColor=070B12" alt="PCI-DSS" />
-  <img src="https://img.shields.io/badge/Target-Perito_Criminal_PF-00FF88?style=flat-square&logoColor=070B12&labelColor=070B12" alt="Target" />
+  <img src="https://img.shields.io/badge/Location-Campinas%2FSP-4183C4?style=flat-square&logoColor=F6F8FA&labelColor=24292E" alt="Location" />
+  <img src="https://img.shields.io/badge/Open_to-Consulting-4183C4?style=flat-square&logoColor=F6F8FA&labelColor=24292E" alt="Open to Consulting" />
+  <img src="https://img.shields.io/badge/PCI--DSS-4.0.1-4183C4?style=flat-square&logoColor=F6F8FA&labelColor=24292E" alt="PCI-DSS" />
+  <img src="https://img.shields.io/badge/Target-Perito_Criminal_PF-2DBA4E?style=flat-square&logoColor=F6F8FA&labelColor=24292E" alt="Target" />
 </p>
 
 ---
@@ -106,13 +106,13 @@ clearance: "Sigilo total · Disponível noites e fins de semana"
 
 <p align="center">
   <a href="https://wa.me/5519995548205" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-Chamar_agora-00FF88?style=for-the-badge&logo=whatsapp&logoColor=070B12&labelColor=070B12" alt="WhatsApp" />
+    <img src="https://img.shields.io/badge/WhatsApp-Chamar_agora-2DBA4E?style=for-the-badge&logo=whatsapp&logoColor=F6F8FA&labelColor=24292E" alt="WhatsApp" />
   </a>
   <a href="mailto:patricksoares901@proton.me">
-    <img src="https://img.shields.io/badge/Email-Enviar_mensagem-00D4FF?style=for-the-badge&logo=protonmail&logoColor=070B12&labelColor=070B12" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Enviar_mensagem-4183C4?style=for-the-badge&logo=protonmail&logoColor=F6F8FA&labelColor=24292E" alt="Email" />
   </a>
   <a href="https://dfir.patricksoares901.workers.dev/#contato" target="_blank">
-    <img src="https://img.shields.io/badge/Site-Formul%C3%A1rio_de_contato-00D4FF?style=for-the-badge&logo=cloudflare&logoColor=070B12&labelColor=070B12" alt="Site" />
+    <img src="https://img.shields.io/badge/Site-Formul%C3%A1rio_de_contato-4183C4?style=for-the-badge&logo=cloudflare&logoColor=F6F8FA&labelColor=24292E" alt="Site" />
   </a>
   <a href="https://www.linkedin.com/in/patricksoares-sec" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -128,9 +128,9 @@ clearance: "Sigilo total · Disponível noites e fins de semana"
 ### `> footer --integrity`
 
 <p align="center">
-  <img src="https://img.shields.io/badge/GPG_Signed_Commits-Verified-00D4FF?style=flat-square&logo=gnupg&logoColor=white&labelColor=070B12" alt="GPG Signed" />
-  <img src="https://img.shields.io/badge/2FA_Enabled-Yes-00FF88?style=flat-square&logo=yubico&logoColor=white&labelColor=070B12" alt="2FA" />
-  <img src="https://img.shields.io/badge/Private_Contributions-Visible-00D4FF?style=flat-square&logo=github&logoColor=white&labelColor=070B12" alt="Private Contributions" />
+  <img src="https://img.shields.io/badge/GPG_Signed_Commits-Verified-4183C4?style=flat-square&logo=gnupg&logoColor=F6F8FA&labelColor=24292E" alt="GPG Signed" />
+  <img src="https://img.shields.io/badge/2FA_Enabled-Yes-2DBA4E?style=flat-square&logo=yubico&logoColor=F6F8FA&labelColor=24292E" alt="2FA" />
+  <img src="https://img.shields.io/badge/Private_Contributions-Visible-4183C4?style=flat-square&logo=github&logoColor=F6F8FA&labelColor=24292E" alt="Private Contributions" />
 </p>
 
 <p align="center">
@@ -146,5 +146,5 @@ clearance: "Sigilo total · Disponível noites e fins de semana"
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,1,1&height=60&section=footer&animation=twinkling&fontAlignY=35&desc=Patrick%20Soares%20%7C%20Security%20Consulting&descAlignY=55&descAlign=50&descSize=14&fontColor=00D4FF&fontAlign=50" alt="Footer Wave" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,1,1&height=60&section=footer&animation=twinkling&fontAlignY=35&desc=Patrick%20Soares%20%7C%20Security%20Consulting&descAlignY=55&descAlign=50&descSize=14&fontColor=4183C4&fontAlign=50" alt="Footer Wave" />
 </p>
