@@ -36,7 +36,7 @@ clearance: "Sigilo total · Disponível noites e fins de semana"
 
 ---
 
-### `> stack --categorized`
+### `> stack`
 
 | Categoria | Tecnologias |
 |-----------|-------------|
@@ -59,7 +59,7 @@ clearance: "Sigilo total · Disponível noites e fins de semana"
 
 ---
 
-### `> pinned_repositories --tools_i_build`
+### `> pinned_repositories`
 
 | Repo | Descrição | Stack | Status |
 |------|-----------|-------|--------|
@@ -73,7 +73,7 @@ clearance: "Sigilo total · Disponível noites e fins de semana"
 
 ---
 
-### `> github_stats --dark_theme`
+### `> github_stats`
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=patricksoares-sec&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&locale=pt-br" alt="GitHub Stats" height="165" />
@@ -86,7 +86,7 @@ clearance: "Sigilo total · Disponível noites e fins de semana"
 
 ---
 
-### `> services --consulting`
+### `> services`
 
 | Serviço | Descrição |
 |---------|-----------|
